@@ -75,14 +75,15 @@ a {
 #sportlight header ul.right li form{
     
     display: flex;
-    align-items: center;
+    align-items: center;;
 }
 #sportlight header ul.right li form select{
     background-color:   rgba(0, 0, 0, 0.74);
     border-radius: 4px;
-    padding: 4px 16px;
+    padding: 4px 25px;
     color: #fff;
     font-size: 18px;
+    background: url(../images/transulate.svg) no-repeat 10px center;
     
 }
 #sportlight header ul.right li form section option:first-child
@@ -90,6 +91,7 @@ a {
     display: block;
     justify-content: space-between;
     width: 100px;
+    
     
 }
 #sportlight header ul.right li a.batton {
@@ -100,13 +102,6 @@ a {
     font-size: 14px;
     color: #fff;
 
-}
-.tran   {
-    background-color:   rgba(0, 0, 0, 0.74);
-    fill: #fff;
-    display: block;
-    height: 100%;
-    margin-left: 3px;
 }
 #sportlight main  {
     align-items: center;
@@ -260,7 +255,7 @@ a {
     text-align: center;
     width: 100%;
     height: 110px;
-    color: #fff;
+    color: #ffffff;
 }
 #form p{
     margin-top: 50px;
@@ -335,7 +330,6 @@ a {
 }
 #foot ul.left li:first-child {
     background-color:   rgba(0, 0, 0, 0.26);
-    border: 1px solid #ffffff9f;
     color: white;
     display: flex;
     align-items: center;
@@ -348,10 +342,12 @@ a {
 }
 #foot ul.left li form select{
     background-color:   rgba(0, 0, 0, 0.74);
+    border: 1px solid #ffffff9f;
     border-radius: 4px;
-    padding: 4px 16px;
+    padding: 4px 25px;
     color: #fff;
     font-size: 18px;
+    background: url(../images/transulate.svg) no-repeat 10px center;
     
 }
 #foot header ul.left li form section option:first-child
