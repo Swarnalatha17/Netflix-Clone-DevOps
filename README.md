@@ -39,7 +39,7 @@ Live Website
 ## Project Screenshots
 
 ### Netflix Clone Homepage
-![Netflix Clone Homepage](netflix-clone-homepage.png)
+![Netflix Clone Homepage]( ./netflix-clone-homepage.png)
 
 ### Jenkins CI/CD Pipeline
-![Jenkins Pipeline](jenkins-pipeline.png)
+![Jenkins Pipeline]( ./jenkins-pipeline.png)
