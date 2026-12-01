@@ -34,3 +34,12 @@ Deploy Docker Container
 AWS EC2
    ↓
 Live Website
+
+
+## Project Screenshots
+
+### Netflix Clone Homepage
+![Netflix Clone Homepage](netflix-clone-homepage.png)
+
+### Jenkins CI/CD Pipeline
+![Jenkins Pipeline](jenkins-pipeline.png)
